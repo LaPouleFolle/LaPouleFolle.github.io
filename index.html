@@ -17,6 +17,7 @@
       <a href="#projets">Projets</a>
       <a href="#parcours">Parcours</a>
       <a href="#competences">Compétences</a>
+      <a href="#terminal">SQL</a>
       <a href="#contact">Contact</a>
       <a class="cv" href="assets/CV_Arsene_Mbabeh_Meye.pdf" download>Télécharger mon CV</a>
     </nav>
@@ -26,7 +27,7 @@
 <main id="haut">
   <section class="hero">
     <p class="surtitre apparait">Montlhéry (91310) · Disponible en CDI à partir de septembre 2027</p>
-    <h1 class="apparait">Data Analyst<br><span>SQL · SAS · Power BI</span></h1>
+    <h1 class="apparait"><span class="mot">Data</span> <span class="mot">Analyst</span><br><span class="defile"><span>SQL</span><span>SAS</span><span>Power BI</span><span>Python</span><span>R</span><span>SQL</span></span></h1>
     <p class="accroche apparait">Quatre ans d'alternance dans le secteur public. Je construis des entrepôts de données, des flux et des tableaux de bord que les équipes utilisent vraiment. Bouge ton doigt ou ta souris : les données suivent.</p>
     <div class="compteurs apparait">
       <div><strong data-compte="4">0</strong><small>ans d'expérience</small></div>
@@ -140,6 +141,19 @@
       <a class="btn plein magnetique" href="assets/CV_Arsene_Mbabeh_Meye.pdf" download>Télécharger mon CV</a>
       <a class="btn ligne magnetique" href="https://www.linkedin.com/in/arsene-mbabeh-meye-4823a9258" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="btn ligne magnetique" href="https://github.com/LaPouleFolle" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </section>
+<section id="terminal">
+    <p class="surtitre apparait">Essaie-le</p>
+    <h2 class="apparait">Pose-moi une question en SQL</h2>
+    <div class="console apparait">
+      <div class="console-barre"><i></i><i></i><i></i><span>arsene@portfolio — requête</span></div>
+      <pre id="sortie">-- Choisis une requête ci-dessous, je l'exécute en direct.</pre>
+      <div class="requetes">
+        <button data-q="profil">SELECT * FROM profil;</button>
+        <button data-q="projets">SELECT titre FROM projets;</button>
+        <button data-q="dispo">SELECT disponibilite FROM agenda;</button>
+      </div>
     </div>
   </section>
 </main>

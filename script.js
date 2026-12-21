@@ -59,3 +59,14 @@ document.querySelectorAll('.magnetique').forEach(el=>{
   el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();
     el.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)';});
   el.addEventListener('pointerleave',()=>{el.style.transform='';});});
+
+// Console SQL interactive
+const reponses={
+profil:"SELECT * FROM profil;\n\n nom        | Arsène MBABEH MEYE\n métier     | Data Analyst\n expérience | 4 ans, secteur public\n base       | Montlhéry (91310)\n\n(1 ligne) — requête exécutée en 0,04 s",
+projets:"SELECT titre FROM projets ORDER BY fierté DESC;\n\n 1 | Entrepôt de données du SYDESL\n 2 | GabonCampus, candidatures au Gabon\n 3 | Analyse de survie des dirigeants\n 4 | Réseau de transport lyonnais (QGIS)\n\n(4 lignes) — requête exécutée en 0,06 s",
+dispo:"SELECT disponibilite FROM agenda;\n\n CDI        | à partir de septembre 2027\n CV         | bouton en haut de cette page\n réponse    | rapide, promis\n\n(1 ligne) — requête exécutée en 0,03 s"};
+const sortie=document.getElementById('sortie');
+document.querySelectorAll('.requetes button').forEach(b=>b.addEventListener('click',()=>{
+  const texte=reponses[b.dataset.q];let i=0;sortie.textContent='';
+  const t=setInterval(()=>{sortie.textContent=texte.slice(0,++i);
+    if(i>=texte.length)clearInterval(t);},9);}));
