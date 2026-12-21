@@ -3,151 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arsène MBABEH MEYE — Data Analyst SQL · SAS · Power BI</title>
-<meta name="description" content="Portfolio d'Arsène MBABEH MEYE, Data Analyst : SQL, SAS, Power BI. Data warehouse, statistiques, dataviz et reporting.">
+<title>Arsène MBABEH MEYE — Data Analyst</title>
+<meta name="description" content="Arsène MBABEH MEYE, Data Analyst SQL, SAS, Power BI. Entrepôt de données SYDESL, GabonCampus, analyse de survie, cartographie QGIS.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="motifs" aria-hidden="true"></canvas>
-<div class="halo halo-a" aria-hidden="true"></div>
-<div class="halo halo-b" aria-hidden="true"></div>
-
-<header class="nav">
-  <a class="logo" href="#haut">Arsène <span>MBABEH MEYE</span></a>
-  <nav>
-    <a href="#profil">Profil</a>
-    <a href="#projets">Projets</a>
-    <a href="#competences">Compétences</a>
-    <a href="#contact">Contact</a>
-    <a class="nav-cv" href="assets/CV_Arsene_Mbabeh_Meye.pdf" download>Télécharger mon CV</a>
-  </nav>
+<header>
+  <div class="barre">
+    <a class="nom" href="#haut">Arsène MBABEH MEYE</a>
+    <nav>
+      <a href="#travaux">Travaux</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#outils">Outils</a>
+      <a href="#contact">Contact</a>
+      <a class="cv" href="assets/CV_Arsene_Mbabeh_Meye.pdf" download>CV (PDF)</a>
+    </nav>
+  </div>
 </header>
-
 <main id="haut">
-  <section class="hero">
-    <p class="surtitle reveal">Montlhéry (91310) · Disponible en CDI à partir de septembre 2027</p>
-    <h1 class="reveal">Data Analyst<br><span class="accent">SQL · SAS · Power BI</span></h1>
-    <p class="lead reveal">4 ans d’expérience en alternance dans le secteur public. Je structure des bases complexes, construis des flux de données et transforme les résultats en outils d’aide à la décision pour les équipes métiers et les autorités.</p>
-    <div class="hero-actions reveal">
-      <a class="btn btn-plein" href="assets/CV_Arsene_Mbabeh_Meye.pdf" download>Télécharger mon CV</a>
-      <a class="btn btn-ligne" href="#projets">Voir mes projets</a>
-    </div>
-    <div class="hero-tags reveal">
-      <span>Data warehouse</span><span>ETL</span><span>Statistiques</span><span>Dataviz</span><span>Reporting</span>
+  <section class="une">
+    <p class="date">Montlhéry, décembre 2026 — disponible en CDI à partir de septembre 2027</p>
+    <h1>Je range des données<br>pour qu'on puisse<br><em>s'en servir.</em></h1>
+    <div class="colonnes">
+      <p>Data Analyst, quatre ans d'alternance dans le secteur public. Au SYDESL, j'ai construit l'entrepôt de données qui alimente le tableau de bord de suivi d'activité. Au quotidien : SQL, SAS, Power BI, et beaucoup de nettoyage avant les beaux graphiques.</p>
+      <p>Master Mégadonnées et Analyse Sociale au CNAM, après un BUT Sciences des Données à Lyon 2. En dehors du travail : une plateforme de candidatures pour les universités gabonaises, une analyse de survie sur la durée des mandats politiques, et une vieille carte QGIS du réseau lyonnais que je garde parce qu'elle m'a appris le métier.</p>
     </div>
   </section>
 
-  <section id="profil" class="section">
-    <p class="surtitle reveal">Profil</p>
-    <h2 class="reveal">Des données complexes,<br>des décisions claires.</h2>
-    <div class="profil-grid">
-      <p class="reveal">Data Analyst avec 4 ans d’expérience en alternance dans le secteur public. J’ai créé un data warehouse au SYDESL et je conçois des tableaux de bord de suivi et de reporting pour les équipes métiers et les autorités.</p>
-      <p class="reveal">Mon parcours : Master Mégadonnées et Analyse Sociale au CNAM (Saint-Denis), après un BUT Sciences des Données à l’Université Lumière Lyon 2. Je travaille au quotidien avec SQL, SAS et les outils de dataviz.</p>
+  <section id="travaux">
+    <h2>Travaux</h2>
+
+    <article>
+      <div class="meta"><span>Nº 1</span><span>SYDESL — Saône-et-Loire</span></div>
+      <h3>L'entrepôt de données du SYDESL</h3>
+      <p>Le syndicat avait des données partout et aucun endroit pour les lire ensemble. J'ai conçu le schéma, écrit les flux d'alimentation, puis le tableau de bord que les équipes ouvrent le matin. Ci-dessous : le rapport de suivi, et le schéma de la base tel qu'il est en production.</p>
+      <figure><img src="assets/captures/rapport_sydesl.png" alt="Tableau de bord de suivi d'activité du SYDESL"><figcaption>Fig. 1 — Tableau de bord de suivi d'activité, SYDESL.</figcaption></figure>
+      <figure><img src="assets/captures/schema_bdd.png" alt="Schéma de la base de données du data warehouse SYDESL"><figcaption>Fig. 2 — Schéma de l'entrepôt de données.</figcaption></figure>
+      <p class="tech">SQL · ETL · Modélisation · Dataviz</p>
+    </article>
+
+    <article>
+      <div class="meta"><span>Nº 2</span><span>GabonCampus — projet personnel</span></div>
+      <h3>Des candidatures universitaires pour le Gabon</h3>
+      <p>Au Gabon, candidater dans une université privée se fait encore beaucoup sur papier. GabonCampus met tout dans le téléphone : profil, choix de l'école et du programme, places disponibles, paiement des frais de dossier par mobile money, réponse de l'école dans l'application. Démonstration construite, pilote en discussion.</p>
+      <p class="tech">Produit · Application mobile · TypeScript — <a href="https://github.com/LaPouleFolle/Fota-Kalis" target="_blank" rel="noopener">code sur GitHub</a></p>
+    </article>
+
+    <article>
+      <div class="meta"><span>Nº 3</span><span>Master — statistiques</span></div>
+      <h3>Combien de temps tient un dirigeant ?</h3>
+      <p>Analyse de survie sur la durée des mandats politiques : qui tombe, quand, et ce qui accélère la chute irrégulière. Kaplan-Meier, modèle de Cox, risques concurrents — d'abord à l'échelle mondiale, puis focus sur l'Afrique depuis les indépendances. Travail en cours, en R et Quarto.</p>
+      <p class="tech">R · Quarto · Kaplan-Meier · Cox — <a href="https://github.com/LaPouleFolle/projet-analyse-survie" target="_blank" rel="noopener">code sur GitHub</a></p>
+    </article>
+
+    <article>
+      <div class="meta"><span>Nº 4</span><span>QGIS — il y a trois ans</span></div>
+      <h3>Le réseau de transport lyonnais, à la main</h3>
+      <p>Mon premier vrai projet de données, fait pendant le BUT : le métro et le tramway de Lyon dessinés sur QGIS, fond communal du Grand Lyon, données IGN. Ce n'est pas le plus technique de cette page, c'est celui qui m'a donné envie de continuer.</p>
+      <figure><img src="assets/captures/reseau-transport-lyon-qgis.jpg" alt="Carte QGIS du réseau de transport lyonnais"><figcaption>Fig. 3 — Réseau de transport lyonnais, carte QGIS.</figcaption></figure>
+      <p class="tech">QGIS · Cartographie · BD TOPO IGN · Data Grand Lyon</p>
+    </article>
+  </section>
+
+  <section id="parcours">
+    <h2>Parcours</h2>
+    <table>
+      <tr><td>2025 — 2027</td><td>Master Mégadonnées et Analyse Sociale, CNAM Saint-Denis. Alternance Data Analyst.</td></tr>
+      <tr><td>2023 — 2025</td><td>Alternant Data Analyst au SYDESL, Mâcon. Création de l'entrepôt de données et des tableaux de bord.</td></tr>
+      <tr><td>2022 — 2025</td><td>BUT Sciences des Données, Université Lumière Lyon 2.</td></tr>
+    </table>
+  </section>
+
+  <section id="outils">
+    <h2>Outils</h2>
+    <div class="colonnes">
+      <p><strong>Langages.</strong> SQL avancé, SAS, Python, R, VBA.</p>
+      <p><strong>Plateformes.</strong> SAS Viya, SAS Visual Analytics, Power BI, Tableau, Apache Superset, Oracle, Excel.</p>
+      <p><strong>Ce que je fais avec.</strong> Pipelines et ETL, intégration de sources hétérogènes, analyse exploratoire, modélisation, KPI, reporting institutionnel, contrôle qualité et documentation.</p>
+      <p><strong>Langues.</strong> Français, langue maternelle. Anglais A2, en cours d'apprentissage — j'y travaille chaque semaine.</p>
     </div>
   </section>
 
-  <section id="projets" class="section">
-    <p class="surtitle reveal">Projets sélectionnés</p>
-    <h2 class="reveal">Ce que j’ai construit.</h2>
-
-    <article class="projet reveal">
-      <div class="projet-texte">
-        <p class="tag">SYDESL · Data warehouse</p>
-        <h3>Entrepôt de données du SYDESL</h3>
-        <p>Création d’un data warehouse pour concevoir et alimenter le tableau de bord de suivi d’activité du SYDESL. Analyse et traitement de données à des fins décisionnelles, conception de tableaux de bord, vulgarisation et présentation des résultats.</p>
-        <ul class="chips"><li>SQL</li><li>ETL</li><li>Data warehouse</li><li>Dataviz</li></ul>
-      </div>
-      <figure class="capture capture-double" data-capture="sydesl">
-        <img src="assets/captures/rapport_sydesl.png" alt="Tableau de bord de suivi d’activité du SYDESL" loading="lazy">
-        <img src="assets/captures/schema_bdd.png" alt="Schéma de la base de données du data warehouse SYDESL" loading="lazy">
-      </figure>
-    </article>
-
-    <article class="projet inverse reveal">
-      <div class="projet-texte">
-        <p class="tag">GabonCampus · Fota-Kalis</p>
-        <h3>Admissions universitaires au Gabon</h3>
-        <p>Plateforme de candidatures pour les universités privées au Gabon, dans l’esprit de Mon Master : création de profil, recherche d’écoles et de programmes avec places disponibles, candidature, paiement des frais de dossier, suivi en temps réel et réponse de l’école dans l’application.</p>
-        <ul class="chips"><li>Application mobile</li><li>TypeScript</li><li>Produit</li></ul>
-        <a class="lien" href="https://github.com/LaPouleFolle/Fota-Kalis" target="_blank" rel="noopener">Voir sur GitHub ↗</a>
-      </div>
-      <figure class="capture" data-capture="gaboncampus">
-        <div class="capture-vide"><span>Capture de production</span><small>à ajouter</small></div>
-      </figure>
-    </article>
-
-    <article class="projet reveal">
-      <div class="projet-texte">
-        <p class="tag">Statistiques · Modélisation</p>
-        <h3>Analyse de survie</h3>
-        <p>Projet de modélisation statistique de la durée avant événement : analyse exploratoire, estimation et interprétation des résultats.</p>
-        <ul class="chips"><li>Statistiques</li><li>Modélisation</li><li>R</li></ul>
-        <a class="lien" href="https://github.com/LaPouleFolle/projet-analyse-survie" target="_blank" rel="noopener">Voir sur GitHub ↗</a>
-      </div>
-      <figure class="capture" data-capture="analyse-survie">
-        <div class="capture-vide"><span>Capture de production</span><small>à ajouter</small></div>
-      </figure>
-    </article>
-
-    <article class="projet inverse reveal">
-      <div class="projet-texte">
-        <p class="tag">Cartographie · QGIS</p>
-        <h3>Réseau de transport lyonnais</h3>
-        <p>Projet personnel réalisé il y a 3 ans : carte du réseau de transport de la ville de Lyon réalisée sur QGIS, lignes de métro et de tramway sur le fond communal du Grand Lyon.</p>
-        <ul class="chips"><li>QGIS</li><li>Cartographie</li><li>BD TOPO IGN</li><li>Data Grand Lyon</li></ul>
-      </div>
-      <figure class="capture" data-capture="reseau-transport-lyon">
-        <img src="assets/captures/reseau-transport-lyon-qgis.jpg" alt="Carte QGIS du réseau de transport lyonnais réalisée par Gabriel" loading="lazy">
-      </figure>
-    </article>
-
-
-  </section>
-
-  <section id="competences" class="section">
-    <p class="surtitle reveal">Compétences</p>
-    <h2 class="reveal">Quatre blocs, un métier.</h2>
-    <div class="blocs">
-      <div class="bloc reveal">
-        <h3>Données &amp; ETL</h3>
-        <ul><li>Pipelines de données &amp; ETL</li><li>Traitement de volumes massifs</li><li>Intégration de sources hétérogènes</li><li>Structuration de référentiels de données</li></ul>
-      </div>
-      <div class="bloc reveal">
-        <h3>Statistiques</h3>
-        <ul><li>Analyse exploratoire</li><li>Statistiques descriptives &amp; inférentielles</li><li>Modélisation prédictive &amp; segmentation</li><li>Études statistiques ad hoc</li></ul>
-      </div>
-      <div class="bloc reveal">
-        <h3>Dataviz &amp; reporting</h3>
-        <ul><li>Conception de KPI &amp; indicateurs clés</li><li>Tableaux de bord interactifs &amp; dataviz</li><li>Reporting institutionnel &amp; réglementaire</li></ul>
-      </div>
-      <div class="bloc reveal">
-        <h3>Qualité &amp; documentation</h3>
-        <ul><li>Optimisation de requêtes &amp; scripts</li><li>Rationalisation &amp; nettoyage de tables</li><li>Contrôle qualité &amp; intégrité des données</li><li>Documentation technique &amp; fonctionnelle</li><li>Rédaction de procédures qualité</li></ul>
-      </div>
-    </div>
-    <div class="outils reveal">
-      <p><strong>Langages :</strong> SQL avancé, SAS, Python, R, VBA</p>
-      <p><strong>Outils :</strong> SAS Viya, SAS Visual Analytics, Power BI, Tableau, Apache Superset, Oracle, Excel</p>
-      <p><strong>Langues :</strong> Français langue maternelle · Anglais A2, en cours d’apprentissage</p>
-    </div>
-  </section>
-
-  <section id="contact" class="section contact">
-    <p class="surtitle reveal">Contact</p>
-    <h2 class="reveal">Parlons de vos données.</h2>
-    <p class="lead reveal">Disponible en CDI à partir de septembre 2027. Mon CV complet est téléchargeable, et mes projets sont sur GitHub.</p>
-    <div class="hero-actions reveal">
-      <a class="btn btn-plein" href="assets/CV_Arsene_Mbabeh_Meye.pdf" download>Télécharger mon CV</a>
-      <a class="btn btn-ligne" href="https://www.linkedin.com/in/arsene-mbabeh-meye-4823a9258" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a class="btn btn-ligne" href="https://github.com/LaPouleFolle" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Disponible en CDI à partir de septembre 2027. Le plus simple : <a href="assets/CV_Arsene_Mbabeh_Meye.pdf" download>télécharger mon CV</a>, me trouver sur <a href="https://www.linkedin.com/in/arsene-mbabeh-meye-4823a9258" target="_blank" rel="noopener">LinkedIn</a>, ou lire mon code sur <a href="https://github.com/LaPouleFolle" target="_blank" rel="noopener">GitHub</a>.</p>
   </section>
 </main>
-
 <footer>
-  <span>Arsène MBABEH MEYE — Data Analyst</span>
-  <span>Montlhéry (91310)</span>
+  <span>Arsène MBABEH MEYE — Montlhéry (91310)</span>
+  <span>Page écrite à la main, sans modèle.</span>
 </footer>
-<script src="script.js"></script>
 </body>
 </html>
