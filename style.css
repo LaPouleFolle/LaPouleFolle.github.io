@@ -7,8 +7,10 @@ body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;backg
 .halo-a{width:520px;height:520px;background:#f8d7d7;top:-180px;right:-140px;animation:derive 14s ease-in-out infinite alternate}
 .halo-b{width:420px;height:420px;background:#d7ecff;bottom:-160px;left:-140px;animation:derive 18s ease-in-out infinite alternate-reverse}
 @keyframes derive{from{transform:translate(0,0) scale(1)}to{transform:translate(-60px,50px) scale(1.12)}}
-header,main,footer{position:relative;z-index:1}
-.nav{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 40px;background:rgba(251,253,252,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--bord)}
+main,footer{position:relative;z-index:1}
+header{position:sticky;top:0;z-index:100}
+section[id]{scroll-margin-top:96px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 40px;background:rgba(255,250,250,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--bord)}
 .logo{font-weight:800;color:var(--encre);text-decoration:none;font-size:18px}
 .logo span{color:var(--vert)}
 .nav nav{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
