@@ -43,6 +43,8 @@ h2{font-size:clamp(34px,5vw,52px);line-height:1.12;letter-spacing:-.015em;margin
 .lien:hover{text-decoration:underline}
 .capture{aspect-ratio:4/3;border-radius:24px;background:linear-gradient(145deg,#ffffff,#fff5f5);border:1.5px dashed #f0b8b8;display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 18px 40px rgba(18,33,26,.06)}
 .capture img{width:100%;height:100%;object-fit:cover;display:block}
+.capture-double{flex-direction:column;gap:16px;padding:16px;aspect-ratio:auto;background:none;border:none;box-shadow:none;overflow:visible}
+.capture-double img{height:auto;aspect-ratio:4/3;border-radius:18px;border:1px solid var(--bord);box-shadow:0 14px 32px rgba(18,33,26,.08)}
 .capture-vide{text-align:center;color:var(--vert);display:flex;flex-direction:column;gap:6px;padding:20px}
 .capture-vide span{font-weight:800;font-size:18px}
 .capture-vide small{color:var(--gris)}
