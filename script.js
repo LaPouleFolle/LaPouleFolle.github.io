@@ -63,7 +63,7 @@ document.querySelectorAll('.magnetique').forEach(el=>{
 // Console SQL interactive
 const reponses={
 profil:"SELECT * FROM profil;\n\n nom        | Arsène MBABEH MEYE\n métier     | Data Analyst\n expérience | 4 ans, secteur public\n base       | Montlhéry (91310)\n\n(1 ligne) — requête exécutée en 0,04 s",
-projets:"SELECT titre FROM projets ORDER BY fierté DESC;\n\n 1 | Entrepôt de données du SYDESL\n 2 | GabonCampus, candidatures au Gabon\n 3 | Analyse de survie des dirigeants\n 4 | Recommandation sociale en PHP, noté 19/20\n 5 | Réseau de transport lyonnais (QGIS)\n\n(5 lignes) — requête exécutée en 0,06 s",
+projets:"SELECT titre FROM projets ORDER BY fierté DESC;\n\n 1 | Entrepôt de données du SYDESL\n 2 | GabonCampus, candidatures au Gabon\n 3 | Analyse de survie des dirigeants\n 4 | Recommandation sociale en PHP, noté 19/20\n 5 | Alternance Data Analyst à l'UTAC\n 6 | Réseau de transport lyonnais (QGIS)\n\n(6 lignes) — requête exécutée en 0,06 s",
 dispo:"SELECT disponibilite FROM agenda;\n\n CDI        | à partir de septembre 2027\n CV         | bouton en haut de cette page\n réponse    | rapide, promis\n\n(1 ligne) — requête exécutée en 0,03 s"};
 const sortie=document.getElementById('sortie');
 document.querySelectorAll('.requetes button').forEach(b=>b.addEventListener('click',()=>{
