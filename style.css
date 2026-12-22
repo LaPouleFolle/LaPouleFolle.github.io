@@ -99,3 +99,9 @@ h1 .mot:nth-child(2){animation-delay:.12s}
 .projet:hover::before{opacity:1}
 figure img{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 figure:hover img{transform:scale(1.035)}
+
+.identite{display:flex;align-items:center;gap:16px;margin-bottom:34px}
+.identite .photo{width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 26px rgba(214,69,69,.35);transition:transform .3s}
+.identite .photo:hover{transform:scale(1.08) rotate(-2deg)}
+.identite strong{display:block;font-size:19px}
+.identite span{color:var(--gris);font-weight:600;font-size:15px}
